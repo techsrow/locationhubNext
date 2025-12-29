@@ -1,7 +1,7 @@
 export const menu = [
   { name: "Home", href: "/" },
   { name: "Sets", href: "/sets-1" },
-  { name: "Setups", href: "/setups" },
+  { name: "Setup", href: "/setup" },
   {
     name: "Add On Services",
     children: [
@@ -22,6 +22,6 @@ export const menu = [
   },
   { name: "Book Now", href: "/book-now" },
   { name: "FAQ", href: "/faq" },
-  { name: "About Us", href: "/about-us" },
+  { name: "About Us", href: "/about-locations-hub-shoot-locations-par-excellence" },
   { name: "Contact Us", href: "/contact-us" },
 ];

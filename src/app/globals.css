@@ -60,3 +60,16 @@
   width: 100% !important;
   text-align: center;
 }
+
+.bg-secondary{
+ background-color: #fcf7f7; 
+}
+.cheading{
+
+  font-size: 17px;
+  font-weight: 600;
+}
+.csubheading{
+ font-size: 15px;
+ font-weight: 500;
+}
