@@ -5,12 +5,12 @@ export const menu = [
   {
     name: "Add On Services",
     children: [
-      { name: "Photographers", href: "/services/photographers" },
-      { name: "Cinematographers", href: "/services/cinematographers" },
-      { name: "Overnight Accommodation", href: "/services/accommodation" },
-      { name: "Restaurant", href: "/services/restaurant" },
-      { name: "Props", href: "/services/props" },
-      { name: "Makeup Artist", href: "/services/makeup" },
+      { name: "Photographers", href: "/add-on-services/pre-wedding-photographers" },
+      { name: "Cinematographers", href: "/add-on-services/pre-wedding-video-shoot" },
+      { name: "Overnight Accommodation", href: "/add-on-services/overnight-accomodation" },
+      { name: "Restaurant", href: "/add-on-services/canteen" },
+      { name: "Props", href: "/add-on-services/props" },
+      { name: "Makeup Artist", href: "/add-on-services/makeup-artist" },
       {
         name: "Costumes",
         children: [
@@ -20,7 +20,19 @@ export const menu = [
       },
     ],
   },
-  { name: "Book Now", href: "/book-now" },
+
+  {
+    name: "Book Now",
+    children: [
+      { name: "Pre Wedding | Maternity", href: "/pre-wedding-or-maternity" },
+      { name: "Product | Garment | Fashion", href: "/product-or-garment-or-fashion" },
+      { name: "Music Video | Ad shoot", href: "/music-video-or-ad-shoot" },
+      { name: "Web series | TV Serial", href: "/web-series-or-tv-serials" },
+     
+     
+    ]
+  },
+ 
   { name: "FAQ", href: "/faq" },
   { name: "About Us", href: "/about-locations-hub-shoot-locations-par-excellence" },
   { name: "Contact Us", href: "/contact-us" },
